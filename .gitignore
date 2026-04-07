@@ -1,0 +1,32 @@
+# dependencies
+node_modules/
+
+# build
+dist/
+dist-ssr/
+
+# local env
+.env
+.env.*.local
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# editor/OS
+.vscode/
+.idea/
+.DS_Store
+
+# Vite cache
+.vite/
+
+# Python/virtualenv
+.venv/
+
+# Local guidelines assets (generated)
+guidelines/extracted/
+guidelines/*.py
